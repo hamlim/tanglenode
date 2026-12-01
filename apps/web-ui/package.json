@@ -22,7 +22,7 @@
     "hono": "^4.7.5",
     "react": "experimental",
     "react-dom": "experimental",
-    "react-router": "8.3.0",
+    "react-router": "8.5.1",
     "tailwindcss": "4.0.15",
     "tinybase": "^5.4.9"
   },
